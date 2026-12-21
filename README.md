@@ -1,66 +1,236 @@
 Farmguide-AI
 
-An AI-powered agricultural assistance application built with Python, Gradio, and MiniCPM5-2B.
+An AI-Powered Agricultural Assistance System
 
 1. Project Overview
 
-Farmguide-AI is an AI-powered application designed to provide users with accessible agricultural information and basic farming guidance.
+Farmguide-AI is an AI-powered agricultural assistance application designed to provide farmers with accessible information and guidance on farming activities.
 
-The application focuses on helping users obtain farming information, make informed crop and fertilizer choices, and understand planting periods.
+The project uses a lightweight language model to assist users with agricultural questions, crop and fertilizer recommendations, and planting calendar information.
 
-2. Main Use Cases
+The application is being developed using Python and Gradio, with MiniCPM5-2B as the selected language model.
 
-The project has three main use cases:
+2. Project Objectives
 
-1. Farming Q&A Assistant – Provides answers to users' general farming-related questions.
-2. Crop and Fertilizer Recommendation – Helps users identify suitable crops and relevant fertilizer information.
-3. Planting Calendar – Provides information about planting and harvesting periods.
+The main objectives of Farmguide-AI are to:
 
-3. Key Features
+- Provide accessible answers to common agricultural questions.
+- Assist farmers with crop and fertilizer recommendations.
+- Provide useful information about planting and harvesting periods.
+- Make agricultural information easier to understand and access.
+- Demonstrate the practical application of open-source language models in agriculture.
 
-The application will include five selected features distributed across the three use cases above. Detailed feature descriptions will be added after the Product Owner and development teams finalize the requirements.
+3. Main Use Cases
+
+The application is organized around three main use cases:
+
+3.1 Farming Q&A Assistant
+
+Allows users to ask agricultural questions and receive relevant information and explanations.
+
+3.2 Crop and Fertilizer Recommendation
+
+Provides crop-related guidance and fertilizer recommendations based on available agricultural information and relevant user inputs.
+
+3.3 Planting Calendar
+
+Provides information about suitable planting and harvesting periods based on available agricultural data.
+
+Note: Recommendations and answers will be based on the agricultural information available to the system. The application should communicate when information is unavailable rather than inventing unsupported recommendations.
 
 4. Technology Stack
 
-- Programming Language: Python
-- User Interface: Gradio
-- AI Model: MiniCPM5-2B
-- Version Control: Git and GitHub
+Component| Technology
+Programming Language| Python
+User Interface| Gradio
+AI Language Model| MiniCPM5-2B
+Model Framework| Hugging Face Transformers
+Deep Learning Framework| PyTorch
+Testing| Pytest
+Version Control| Git and GitHub
+Automation / CI| GitHub Actions
 
-Additional libraries and dependencies are listed in "requirements.txt".
+The final dependencies and implementation details may be updated as the development teams complete their integration.
 
-5. Project Structure
+5. AI Model Information
 
-The repository structure will be updated as the development teams agree on the application architecture.
+Selected Model: MiniCPM5-2B
 
-6. Installation and Setup
+The project uses MiniCPM5-2B as its selected language model for processing agricultural questions and generating relevant responses.
 
-Installation instructions will be provided once the application structure and dependencies have been finalized.
+The model's implementation, configuration, and integration will be handled by the AI/ML Engineering team.
 
-The initial Python dependencies can be found in "requirements.txt".
+Model repository and licensing information should be documented in the project documentation before deployment.
 
-7. Contribution Guidelines
+6. Project Repository Structure
 
-Contributions should follow the procedures outlined in "CONTRIBUTING.md" (CONTRIBUTING.md).
+Farmguide-AI/
+│
+├── README.md
+├── LICENSE
+├── CONTRIBUTING.md
+├── requirements.txt
+├── .gitignore
+│
+├── app.py
+│
+├── data/
+│   └── Agricultural datasets and structured farming information
+│
+├── src/
+│   └── Application source code
+│
+├── tests/
+│   └── Automated and functional tests
+│
+├── docs/
+│   └── Project documentation
+│
+└── .github/
+    └── workflows/
+        └── ci.yml
 
-General workflow:
+The repository structure may be expanded or adjusted as the development teams agree on the final application architecture.
 
-1. Fork the repository.
-2. Create a branch for your assigned task.
-3. Make and commit your changes.
-4. Submit a Pull Request.
-5. Wait for review and approval before merging.
+7. Project Team
 
-Project tasks and issues should be tracked through GitHub Issues.
+The project is organized into five subteams.
 
-8. Testing
+7.1 Product & Project Management
 
-Testing procedures, test cases, and results will be documented as development progresses.
+Full Name| Registration Number| GitHub Username| Assigned Role
+Abdullahi Haruna Abdullahi| 00819| "@yaawaleed-tech" (https://github.com/yaawaleed-tech)| Project Manager, Subteam Lead
+Hussaini Halliru Abdulrahman| 00818| "@HussainHalliru" (https://github.com/HussainHalliru)| Product Owner
+Hauwa Kuliya Maliki| 00858| "@Hauwamk" (https://github.com/Hauwamk)| Product Analyst
 
-9. Project Team
+7.2 AI/ML Engineering
 
-Team member names, roles, and GitHub contributions will be added as the project progresses.
+Full Name| Registration Number| GitHub Username| Assigned Role
+Yusuf Hudu| 00859| "@yusufhudu2001fta-debug" (https://github.com/yusufhudu2001fta-debug)| Subteam Lead, AI/ML Engineer
+Alhassan Sagir Uba| 00808| Pending| AI/ML Engineer
 
-10. License
+7.3 Backend & API
 
-This project is licensed under the Apache License 2.0. See the "LICENSE" (LICENSE) file for details.
+Full Name| Registration Number| GitHub Username| Assigned Role
+Ahmad Farouk Umar| 00848| "@Ahmadfarouk01" (https://github.com/Ahmadfarouk01)| Subteam Lead, Backend Engineer
+Mus'ab Umar| 00849| "@engmusabumar" (https://github.com/engmusabumar)| Backend Engineer
+
+7.4 Frontend
+
+Full Name| Registration Number| GitHub Username| Assigned Role
+Abdulrahman Muhammad| 00838| "@Amerhn" (https://github.com/Amerhn)| Subteam Lead, Frontend Engineer
+Hamisu Iliyasu Alhaji| 00829| "@Hamisu01" (https://github.com/Hamisu01)| Frontend Engineer
+
+7.5 QA, Testing & DevOps
+
+Full Name| Registration Number| GitHub Username| Assigned Role
+Ahmad Dauda Idris| 00828| "@AhmadID828" (https://github.com/AhmadID828)| Subteam Lead, QA Engineer / Code Reviewer
+Usman Aminu Muhammad| 00839| "@UsmanA3" (https://github.com/UsmanA3)| Repository Manager, QA Engineer / Code Reviewer
+
+8. Installation and Setup
+
+The following are preliminary setup instructions. The final installation procedure will depend on the completed model and application integration.
+
+Prerequisites
+
+- Python installed.
+- Git installed.
+- Internet connection for downloading required dependencies and model files.
+
+Clone the Repository
+
+git clone <https://github.com/UsmanA3/Farmguide-AI>
+cd Farmguide-AI
+
+Install Dependencies
+
+pip install -r requirements.txt
+
+Run the Application
+
+python app.py
+
+The application launch instructions will be finalized when the Gradio interface and backend integration are completed.
+
+9. Contribution Guidelines
+
+Contributions are managed through GitHub to ensure that development work is organized and traceable.
+
+All contributors are expected to:
+
+1. Work on their assigned tasks.
+2. Create or use an appropriate GitHub Issue to track their work.
+3. Make changes through a separate branch or fork.
+4. Use meaningful commit messages.
+5. Submit a Pull Request (PR) for review.
+6. Address review comments where necessary.
+7. Provide relevant test evidence for submitted changes.
+
+Branch Naming Examples
+
+feature/farming-assistant
+feature/crop-recommendation
+feature/planting-calendar
+fix/input-validation
+test/application-tests
+docs/update-readme
+
+Commit Message Examples
+
+feat: add farming assistant interface
+fix: handle empty user input
+test: add crop recommendation tests
+docs: update project documentation
+
+Pull Request and Review Policy
+
+- All code changes must be submitted through Pull Requests.
+- Designated QA reviewers are responsible for reviewing and approving submitted PRs.
+- Contributors must not bypass the review process.
+- Only the course tutor is permitted to merge Pull Requests into the "main" branch, in accordance with the assignment requirements.
+
+For further details, see "CONTRIBUTING.md" (CONTRIBUTING.md).
+
+10. Testing and Continuous Integration
+
+The project includes a "tests/" directory for automated and functional testing.
+
+GitHub Actions will be used for Continuous Integration (CI) to automate relevant checks, such as:
+
+- Python syntax validation.
+- Code quality checks.
+- Automated tests.
+- Basic application checks that do not require downloading the full AI model.
+
+The CI workflow will be maintained in:
+
+.github/workflows/ci.yml
+
+11. Project Documentation
+
+Additional project documents and supporting materials are maintained in the "docs/" directory.
+
+These may include:
+
+- Product definition and functional scope.
+- Use cases and requirements.
+- Acceptance criteria.
+- Agricultural data sources.
+- Testing documentation.
+- Application architecture and implementation notes.
+
+12. License
+
+This project is licensed under the Apache License 2.0.
+
+See the "LICENSE" (LICENSE) file for details.
+
+Important: External AI models, datasets, and other third-party resources retain their respective licenses and usage conditions. These should be documented separately where applicable.
+
+---
+
+Project: Farmguide-AI
+Course: SWE4206
+Project Type: Open-Source AI Application
+Development Language: Python
+Repository License: Apache License 2.0
