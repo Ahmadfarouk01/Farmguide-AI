@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Environment variables
+.env
+
+# AI model weights
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+
+# Downloaded models and datasets
+models/
+datasets/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
