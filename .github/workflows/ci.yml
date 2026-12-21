@@ -1,0 +1,36 @@
+name: Farmguide-AI CI
+
+# Run the workflow when code is pushed or a pull request is opened.
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+# Allow the workflow to read repository contents.
+permissions:
+  contents: read
+
+jobs:
+  python-check:
+    name: Python Syntax Check
+    runs-on: ubuntu-latest
+
+    steps:
+      # Download the repository code.
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      # Set up Python.
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      # Check Python files for syntax errors.
+      - name: Check Python syntax
+        run: |
+          python -m compileall -q app.py src tests
