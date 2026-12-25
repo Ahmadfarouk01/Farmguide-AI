@@ -1,21 +1,21 @@
-from .schemas import AskResult
+from .schemas import BackendResult
 
 
-def ask(question: str) -> AskResult:
+def ask(question: str) -> BackendResult:
     """Answer a farming question. FAKE for now: real data and model come later."""
     question = question.strip()
 
     if not question:
         return {
-            "answer": "Please type a question.",
-            "sources": [],
+            "status": "invalid_input",
+            "answer": "Please type a farming question.",
             "warning": None,
-            "found": False,
+            "source": None,
         }
 
     return {
+        "status": "ok",
         "answer": f"[TEST ANSWER] You asked: {question}",
-        "sources": [{"title": "Example source", "url": "https://example.com"}],
         "warning": "This is a test warning.",
-        "found": True,
+        "source": "Example source, https://example.com",
     }

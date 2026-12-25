@@ -1,13 +1,10 @@
-from typing import TypedDict
+from typing import Literal, TypedDict
+
+Status = Literal["ok", "invalid_input", "no_result", "refused", "error"]
 
 
-class Source(TypedDict):
-    title: str
-    url: str
-
-
-class AskResult(TypedDict):
+class BackendResult(TypedDict):
+    status: Status
     answer: str
-    sources: list[Source]
     warning: str | None
-    found: bool
+    source: str | None
